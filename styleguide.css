@@ -1,0 +1,12 @@
+:root {
+  --shades-5: rgba(16, 62, 19, 1);
+  --brandprimary: rgba(76, 175, 79, 1);
+  --neutralsilver: rgba(245, 247, 250, 1);
+  --tintt-5: rgba(232, 245, 233, 1);
+  --tintt-4: rgba(200, 230, 201, 1);
+  --neutralwhite-stroke: rgba(171, 190, 209, 1);
+  --shades-2: rgba(56, 142, 59, 1);
+  --neutralwhite: rgba(255, 255, 255, 1);
+  --default-white: rgba(255, 255, 255, 1);
+  --text-gray-300: rgba(217, 219, 225, 1);
+}
